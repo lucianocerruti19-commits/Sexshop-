@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>De a dos o más - Stock Premium</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!-- Login -->
+  <div id="login-screen" class="screen">
+    <h2>Iniciar Sesión</h2>
+    <input type="text" id="username" placeholder="Usuario">
+    <input type="password" id="password" placeholder="Contraseña">
+    <button id="loginBtn">Entrar</button>
+    <p id="login-error" class="error"></p>
+  </div>
+
+  <!-- App -->
+  <div id="app-screen" class="screen hidden">
+    <header>
+      <h1>De a dos o más</h1>
+      <button id="logoutBtn">Cerrar Sesión</button>
+    </header>
+
+    <aside id="sidebar">
+      <h3>Categorías</h3>
+      <ul id="category-list"></ul>
+      <hr>
+      <button id="admin-toggle">Panel Admin</button>
+      <button id="history-toggle">Historial Ventas</button>
+    </aside>
+
+    <main> <div id="banner-container">
+  <img id="banner-image" src="banner.png" alt="Banner De a dos o más">
+</div>
+      <section id="inventory-section">
+        <table id="inventory-table">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Marca</th>
+              <th>Tamaño</th>
+              <th>Precio</th>
+              <th>Cantidad</th>
+              <th>Categoría</th>
+              <th>Editar</th>
+              <th>Eliminar</th>
+              <th>Vender</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+
+      <!-- Panel admin -->
+      <section id="admin-panel" class="hidden">
+        <h3>Agregar Producto</h3>
+        <form id="add-product-form">
+          <input type="text" id="product-name" placeholder="Nombre" required>
+          <input type="text" id="product-brand" placeholder="Marca">
+          <input type="text" id="product-size" placeholder="Tamaño">
+          <input type="number" id="product-price" placeholder="Precio" required>
+          <input type="number" id="product-quantity" placeholder="Cantidad" required>
+          <select id="product-category"></select>
+          <button type="submit">Agregar</button>
+        </form>
+      </section>
+
+      <!-- Historial -->
+      <section id="sales-history" class="hidden">
+        <h3>Historial de Ventas</h3>
+        <label>Filtrar categoría:
+          <select id="filter-category"></select>
+        </label>
+        <label>Filtrar usuario:
+          <select id="filter-user"></select>
+        </label>
+        <label>Filtrar fecha:
+          <select id="filter-date">
+            <option value="all">Todo</option>
+            <option value="day">Hoy</option>
+            <option value="week">Semana</option>
+            <option value="month">Mes</option>
+          </select>
+        </label>
+        <div id="history-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

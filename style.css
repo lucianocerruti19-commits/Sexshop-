@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #ffc0cb; /* rosado */
+  color: #000;
+}
+
+.screen { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; }
+.hidden { display: none; }
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background-color: #c62828; /* rojo */
+  color: #fff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#sidebar {
+  background-color: #ffb6c1;
+  padding: 1rem;
+  width: 220px;
+  height: calc(100vh - 70px);
+  overflow-y: auto;
+  float: left;
+}
+
+#category-list { list-style: none; padding: 0; }
+#category-list li {
+  margin: 0.5rem 0;
+  cursor: pointer;
+  padding: 0.3rem 0.5rem;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+#category-list li:hover, #category-list li.active { background-color: #c62828; color: #fff; }
+
+main { margin-left: 230px; padding: 1rem; }
+
+#inventory-table {
+  width: 100%;
+  border-collapse: collapse;
+  max-height: 60vh;
+  display: block;
+  overflow-y: auto;
+}
+#inventory-table th, #inventory-table td {
+  border: 1px solid #c62828;
+  padding: 0.5rem;
+  text-align: center;
+}
+#inventory-table th {
+  position: sticky;
+  top: 0;
+  background-color: #c62828;
+  color: #fff;
+}
+
+button { cursor: pointer; border: none; padding: 0.3rem 0.5rem; border-radius: 4px; transition: 0.2s; }
+button:hover { opacity: 0.8; }
+
+#admin-panel { background-color: #ffe4e1; padding: 1rem; border-radius: 10px; margin-top: 1rem; }
+#sales-history { background-color: #ffe4e1; padding: 1rem; border-radius: 10px; margin-top: 1rem; max-height: 50vh; overflow-y: auto; } 
+#banner-container {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+#banner-container img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
